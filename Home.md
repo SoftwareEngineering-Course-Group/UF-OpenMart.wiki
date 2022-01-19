@@ -6,4 +6,13 @@ Welcome to the UF-OpenMart wiki!
 
 - [APIs](#APIs)
 
+### Description
+
+### APIs
+
+|   API   | Method |   Descriptions   |
+| ---- | ------ | ---- |
+| /getUsers | GET |      |
+|      | POST |      |
+|      |        |      |
 
