@@ -8,11 +8,5 @@ Welcome to the UF-OpenMart wiki!
 
 ### Description
 
-### APIs
-
-|   API   | Method |   Descriptions   |
-| ---- | ------ | ---- |
-| /getUsers | GET |      |
-|      | POST |      |
-|      |        |      |
+The 
 
